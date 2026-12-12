@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-labelledby="title desc">
+<title id="title">VaaniSaathi — बोलकर सीखें</title>
+<desc id="desc">A warm green and cream banner for a Hindi voice-first science learning companion, featuring a book, microphone and sound waves.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#123f32"/><stop offset=".58" stop-color="#1d6049"/><stop offset="1" stop-color="#2d7656"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe7a5"/><stop offset="1" stop-color="#e9b85a"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#b7e4bd" stop-opacity=".22"/><stop offset="1" stop-color="#b7e4bd" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="38" height="38" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#eff8ee" opacity=".13"/></pattern>
+</defs>
+<rect width="1600" height="420" rx="30" fill="url(#bg)"/>
+<rect width="1600" height="420" rx="30" fill="url(#dots)"/>
+<circle cx="1320" cy="95" r="320" fill="url(#glow)"/>
+<circle cx="150" cy="360" r="250" fill="url(#glow)"/>
+<!-- Decorative speech waves -->
+<g fill="none" stroke="#c8e8ce" stroke-width="5" opacity=".38" stroke-linecap="round">
+  <path d="M90 178v64M115 150v120M140 126v168M165 158v105M190 180v60"/>
+  <path d="M1250 140q70 70 0 140M1290 105q105 105 0 210M1330 75q135 135 0 270"/>
+</g>
+<!-- Book and microphone emblem -->
+<g transform="translate(275 105)">
+  <rect x="0" y="0" width="230" height="210" rx="34" fill="#ffffff" opacity=".08" stroke="#dcefe0" stroke-opacity=".45" stroke-width="2"/>
+  <path d="M45 66q45-18 78 6v102q-33-24-78-6z" fill="#f7fbf3" stroke="#dcefe0" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M123 72q34-24 77-6v102q-43-18-77 6z" fill="#e8f3e8" stroke="#dcefe0" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M123 73v101" stroke="#b6d5bc" stroke-width="3"/>
+  <path d="M64 91q22-6 42 2M64 111q22-6 42 2M144 93q21-9 42-3M144 113q21-9 42-3" fill="none" stroke="#76a98a" stroke-width="4" stroke-linecap="round"/>
+  <g transform="translate(150 16)">
+    <rect x="0" y="0" width="40" height="70" rx="20" fill="url(#gold)" stroke="#fff0c8" stroke-width="3"/>
+    <path d="M-10 42v9a30 30 0 0 0 60 0v-9M20 81v17M5 98h30" fill="none" stroke="#ffe6a9" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</g>
+<!-- Title -->
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+  <text x="600" y="164" font-size="86" font-weight="800" letter-spacing="1.5" fill="#fffdf5">VaaniSaathi</text>
+  <text x="607" y="228" font-size="40" font-weight="700" fill="#ffe5a4">वाणी साथी · बोलकर सीखें</text>
+  <text x="607" y="284" font-size="24" fill="#e1f0e3">A voice-first Hindi science learning companion</text>
+  <rect x="605" y="322" width="430" height="2" rx="1" fill="url(#gold)" opacity=".9"/>
+  <text x="607" y="358" font-size="17" font-weight="600" letter-spacing="2" fill="#c4e1ca">CLASS 10 SCIENCE  •  HINDI &amp; HINGLISH  •  LEARN AT YOUR PACE</text>
+</g>
+<path d="M0 405q360-52 690 0t910-10" fill="none" stroke="#f2d28a" stroke-opacity=".7" stroke-width="3"/>
+</svg>
