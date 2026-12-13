@@ -196,7 +196,7 @@ VaaniSaathi/
 ## 🧭 Current scope and possible next steps
 
 **Included in this prototype**
-- 16 short, curriculum-aligned starter lessons across Chemistry, Biology, Physics, and the environment.
+- 17 short, curriculum-aligned starter lessons across Chemistry, Biology, Physics, and the environment.
 - Browser-based Hindi speech input and output.
 - A short quiz and local homework-note workflow.
 - Basic service-worker caching and Docker packaging.
