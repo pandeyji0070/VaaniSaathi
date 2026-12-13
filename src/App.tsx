@@ -314,7 +314,7 @@ export default function App() {
           {lessons.map((lesson) => (
             <button key={lesson.id} className="topic-button" onClick={() => startLesson(lesson)}>
               <BookOpen size={19} />
-              <span>{lesson.title}</span>
+              <span>{lesson.title}{lesson.assessment === "formative" && <small className="lesson-assessment"> · अभ्यास</small>}</span>
             </button>
           ))}
         </div>
