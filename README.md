@@ -26,7 +26,7 @@ The prototype uses a small set of lesson content bundled with the app and the br
 
 | Feature | What it does |
 |---|---|
-| 📖 Three ready-to-use lessons | Reflection of Light, Photosynthesis, and Ohm's Law |
+| 📖 17 starter lessons | Chemistry, Biology, Physics, and the environment |
 | 🎙️ Hindi voice input | Uses the browser's Web Speech Recognition API with the `hi-IN` language setting, where supported |
 | 🔊 Hindi speech output | Reads explanations and prompts using the browser's Speech Synthesis API |
 | ⚡ Quick topic buttons | Start a lesson without using the microphone |
