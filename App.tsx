@@ -27,6 +27,7 @@ declare global {
 
 const yesWords = ["haan", "ha", "ji", "yes", "sahi", "theek hai", "हाँ", "हां", "जी", "सही"];
 const noWords = ["nahi", "na", "no", "galat", "नहीं", "ना", "गलत"];
+type TopicQuestion = { question: string; accepted: string[]; topic: string };
 
 export default function App() {
   const [state, setState] = useState<AppState>("IDLE");
@@ -37,6 +38,7 @@ export default function App() {
   const [quizIndex, setQuizIndex] = useState(0);
   const [quizScore, setQuizScore] = useState(0);
   const [quizAnswer, setQuizAnswer] = useState("");
+  const [quizQuestions, setQuizQuestions] = useState<TopicQuestion[]>([]);
   const [dictation, setDictation] = useState("");
   const [savedNotes, setSavedNotes] = useState<string[]>(() => {
     try { return JSON.parse(localStorage.getItem("vaani-notes") || "[]"); } catch { return []; }
@@ -136,17 +138,24 @@ export default function App() {
   }
 
   function startQuiz() {
+    const questionBank = lessons.flatMap((lesson) => lesson.questions.map((question) => ({ ...question, topic: lesson.title })));
+    const shuffled = [...questionBank];
+    for (let index = shuffled.length - 1; index > 0; index--) {
+      const swapIndex = Math.floor(Math.random() * (index + 1));
+      [shuffled[index], shuffled[swapIndex]] = [shuffled[swapIndex], shuffled[index]];
+    }
+    const selected = shuffled.slice(0, 3);
+    setQuizQuestions(selected);
     setActiveLesson(null);
     setQuizIndex(0);
     setQuizScore(0);
     setQuizAnswer("");
     setState("QUIZ");
-    say(`पहला सवाल। ${lessons[0].questions[0].question}`, "QUIZ");
+    if (selected[0]) say(`पहला सवाल। ${selected[0].question}`, "QUIZ");
   }
 
   function checkQuiz(answer: string) {
-    const allQuestions = lessons.flatMap((lesson) => lesson.questions.map((question) => ({ ...question, topic: lesson.title })));
-    const current = allQuestions[quizIndex];
+    const current = quizQuestions[quizIndex];
     if (!current) return;
     const normalizedAnswer = normalize(answer);
     const correct = current.accepted.some((word) => normalizedAnswer.includes(normalize(word)));
@@ -161,7 +170,7 @@ export default function App() {
       return;
     }
     setQuizIndex(nextIndex);
-    const next = allQuestions[nextIndex];
+    const next = quizQuestions[nextIndex];
     say(`${correct ? "बहुत अच्छा, सही जवाब।" : "कोई बात नहीं, फिर कोशिश करेंगे।"} अगला सवाल। ${next.question}`, "QUIZ");
   }
 
@@ -240,8 +249,7 @@ export default function App() {
     setFailures((count) => count + 1);
   }
 
-  const allQuestions = lessons.flatMap((lesson) => lesson.questions.map((question) => question));
-  const activeQuestion = allQuestions[quizIndex];
+  const activeQuestion = quizQuestions[quizIndex];
 
   return (
     <main className="app-shell">
@@ -314,7 +322,7 @@ export default function App() {
           {lessons.map((lesson) => (
             <button key={lesson.id} className="topic-button" onClick={() => startLesson(lesson)}>
               <BookOpen size={19} />
-              <span>{lesson.title}</span>
+              <span>{lesson.title}{lesson.assessment === "formative" && <small className="topic-note">अभ्यास</small>}</span>
             </button>
           ))}
         </div>
