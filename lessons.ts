@@ -64,7 +64,7 @@ export const lessons: Lesson[] = [
       { question: "विद्युत धारा को English में क्या कहते हैं?", accepted: ["current", "करंट"] },
       { question: "Resistance का हिंदी अर्थ क्या है?", accepted: ["प्रतिरोध"] }
     ]
-  }
+  },
   {
     id: "chemical-reactions",
     title: "Chemical Reactions and Equations",
