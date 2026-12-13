@@ -26,7 +26,7 @@ The prototype uses a small set of lesson content bundled with the app and the br
 
 | Feature | What it does |
 |---|---|
-| 📖 17 starter lessons | Chemistry, Biology, Physics, and the environment |
+| 📖 18 starter lessons | Chemistry, Biology, Physics, and the environment |
 | 🎙️ Hindi voice input | Uses the browser's Web Speech Recognition API with the `hi-IN` language setting, where supported |
 | 🔊 Hindi speech output | Reads explanations and prompts using the browser's Speech Synthesis API |
 | ⚡ Quick topic buttons | Start a lesson without using the microphone |
@@ -201,7 +201,7 @@ VaaniSaathi/
 - A short quiz and local homework-note workflow.
 - Basic service-worker caching and Docker packaging.
 
-**Scope note:** Topic mapping follows the [CBSE Class X Science 2026–27 curriculum](https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf). Topics marked as formative in that syllabus are labelled “अभ्यास” in the lesson picker. This is a set of starter explanations, not full syllabus coverage or a replacement for the prescribed textbook.
+**Scope note:** Topic mapping follows the [CBSE Class X Science 2026–27 curriculum](https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf). Topics marked for formative assessment in that syllabus are labelled “अभ्यास” in the lesson picker. This is a set of starter explanations, not full syllabus coverage or a replacement for the prescribed textbook.
 
 **Not included yet**
 - Generative or open-ended AI question answering.
