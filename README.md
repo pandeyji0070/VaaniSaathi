@@ -196,10 +196,12 @@ VaaniSaathi/
 ## 🧭 Current scope and possible next steps
 
 **Included in this prototype**
-- Three bundled Science lessons.
+- 16 short, curriculum-aligned starter lessons across Chemistry, Biology, Physics, and the environment.
 - Browser-based Hindi speech input and output.
 - A short quiz and local homework-note workflow.
 - Basic service-worker caching and Docker packaging.
+
+**Scope note:** Topic mapping follows the [CBSE Class X Science 2026–27 curriculum](https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf). Topics marked as formative in that syllabus are labelled “अभ्यास” in the lesson picker. This is a set of starter explanations, not full syllabus coverage or a replacement for the prescribed textbook.
 
 **Not included yet**
 - Generative or open-ended AI question answering.
